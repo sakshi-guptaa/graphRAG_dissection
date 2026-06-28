@@ -1,0 +1,167 @@
+[
+  {
+    "question": "Which company, covered by both The Verge and TechCrunch, is at the center of discussions for using relevance, distance, and prominence to rank local search results and for anticompetitive practices that affect news publishers' content, readers, and ad revenue?",
+    "answer": "Google",
+    "evidence_doc_ids": [
+      "doc_0127",
+      "doc_0033"
+    ],
+    "question_type": "inference_query"
+  },
+  {
+    "question": "What entity is likely to win a legal case regarding phones and app stores according to an article from The Verge, and is also accused by a news publisher in a class action antitrust suit reported by TechCrunch for harming their business through anticompetitive practices?",
+    "answer": "Google",
+    "evidence_doc_ids": [
+      "doc_0355",
+      "doc_0033"
+    ],
+    "question_type": "inference_query"
+  },
+  {
+    "question": "Which AI-powered chatbot, developed by OpenAI and featured in TechCrunch articles, can assist with tasks ranging from debugging code to composing music, and also generates text based on user prompts?",
+    "answer": "ChatGPT",
+    "evidence_doc_ids": [
+      "doc_0048",
+      "doc_0047"
+    ],
+    "question_type": "inference_query"
+  },
+  {
+    "question": "Which AI tool, reported by both Engadget and TechCrunch, achieved a milestone of 100 million users per day in March and is known for its diverse capabilities including completing and debugging code, composing music, and emulating a computer running Linux?",
+    "answer": "ChatGPT",
+    "evidence_doc_ids": [
+      "doc_0099",
+      "doc_0047"
+    ],
+    "question_type": "inference_query"
+  },
+  {
+    "question": "What company is at the center of concerns regarding both potential foul play in search practices reported by The Age and the anticompetitive siphoning of content, readers, and ad revenue from news publishers as discussed by TechCrunch?",
+    "answer": "Google",
+    "evidence_doc_ids": [
+      "doc_0032",
+      "doc_0033"
+    ],
+    "question_type": "inference_query"
+  },
+  {
+    "question": "Did the TechCrunch article fail to report a workforce reduction at Epic Games, while The Verge article discusses Epic Games' portrayal in a legal battle, without mentioning any layoffs?",
+    "answer": "no",
+    "evidence_doc_ids": [
+      "doc_0049",
+      "doc_0299"
+    ],
+    "question_type": "comparison_query"
+  },
+  {
+    "question": "Does the TechCrunch article suggest that Flipboard's implementation of the ActivityPub protocol is aimed at changing its platform structure, while The Verge article focuses on the structural elements of posts within the ActivityPub protocol itself?",
+    "answer": "Yes",
+    "evidence_doc_ids": [
+      "doc_0507",
+      "doc_0508"
+    ],
+    "question_type": "comparison_query"
+  },
+  {
+    "question": "Does the TechCrunch article on the antitrust suit against Google by a news publisher claim that Google's behavior towards news publishers is anticompetitive, in contrast to the TechCrunch article on Epic Games' legal battle with Google which discusses the transparency of Google's legal discovery process?",
+    "answer": "Yes",
+    "evidence_doc_ids": [
+      "doc_0033",
+      "doc_0042"
+    ],
+    "question_type": "comparison_query"
+  },
+  {
+    "question": "Does the TechCrunch article suggest that Meta is maintaining the same approach to content moderation in response to the Israel-Hamas war compared to Elon Musk's approach to content moderation on his platforms following Hamas attacks, as reported by TechCrunch?",
+    "answer": "no",
+    "evidence_doc_ids": [
+      "doc_0335",
+      "doc_0025"
+    ],
+    "question_type": "comparison_query"
+  },
+  {
+    "question": "Does the TechCrunch article claim that Google's anticompetitive behavior specifically harms news publishers' revenue, while The Age article suggests a general acceptance of foul play by Google without specifying the impact on revenue?",
+    "answer": "Yes",
+    "evidence_doc_ids": [
+      "doc_0033",
+      "doc_0032"
+    ],
+    "question_type": "comparison_query"
+  },
+  {
+    "question": "Between the TechCrunch report on Sam Bankman-Fried published on October 7, 2023, and The Verge report on Sam Bankman-Fried published on October 28, 2023, was there a change in the narrative regarding Sam Bankman-Fried's management of his business ventures?",
+    "answer": "Yes",
+    "evidence_doc_ids": [
+      "doc_0011",
+      "doc_0053"
+    ],
+    "question_type": "temporal_query"
+  },
+  {
+    "question": "After the TechCrunch report on October 7, 2023, concerning Dave Clark's comments on Flexport, and the subsequent TechCrunch article on October 30, 2023, regarding Ryan Petersen's actions at Flexport, was there a change in the nature of the events reported?",
+    "answer": "Yes",
+    "evidence_doc_ids": [
+      "doc_0011",
+      "doc_0537"
+    ],
+    "question_type": "temporal_query"
+  },
+  {
+    "question": "Between the TechCrunch report on the situation at OpenAI involving Sam Altman published on November 18, 2023, and the subsequent TechCrunch report on Sam Altman's plans after his departure from OpenAI published on the same day, was there a change in the narrative regarding Sam Altman's professional intentions?",
+    "answer": "No",
+    "evidence_doc_ids": [
+      "doc_0333",
+      "doc_0415"
+    ],
+    "question_type": "temporal_query"
+  },
+  {
+    "question": "Between the TechCrunch report on Meta's moderation bias problem suppressing Palestinian voices published on October 19, 2023, and the TechCrunch report on Meta's perfect compliance with the Children\u2019s Online Privacy Protection Act published on November 27, 2023, was there a change in the nature of issues reported concerning Meta's platform practices?",
+    "answer": "no",
+    "evidence_doc_ids": [
+      "doc_0106",
+      "doc_0304"
+    ],
+    "question_type": "temporal_query"
+  },
+  {
+    "question": "Has the focus of the European Commission's actions reported by TechCrunch changed from addressing unfair practices in Meta's ad-free subscription model to concerns about illegal content and disinformation in Elon Musk's X platform?",
+    "answer": "Yes",
+    "evidence_doc_ids": [
+      "doc_0153",
+      "doc_0140"
+    ],
+    "question_type": "temporal_query"
+  },
+  {
+    "question": "Considering the information from an article by The Verge and another by Forbes about Sygic, which letter represents both the first character of the European country where Sygic is headquartered and the last character of the name of Sygic's CEO as mentioned in these articles?",
+    "answer": "Insufficient information.",
+    "evidence_doc_ids": [],
+    "question_type": "null_query"
+  },
+  {
+    "question": "Considering the information from an article in The New York Times and another in The Wall Street Journal about Stephen G. Wozniak, what single letter represents the first initial of the university that Wozniak attended, which was also mentioned as the place where he delivered a keynote speech on innovation and technology in the second article?",
+    "answer": "Insufficient information.",
+    "evidence_doc_ids": [],
+    "question_type": "null_query"
+  },
+  {
+    "question": "Considering an article from The Times of India detailing Suhana Khan's debut in acting and another from Hindustan Times discussing a film festival where her first film was screened, which city hosted the festival where Suhana Khan's debut film was showcased according to these sources?",
+    "answer": "Insufficient information.",
+    "evidence_doc_ids": [],
+    "question_type": "null_query"
+  },
+  {
+    "question": "Considering the features highlighted in an article from The Verge about the iPhone 13's camera system and the battery life improvements mentioned in a piece by CNET, which model of the iPhone 13 series, represented by a single Roman numeral, was noted for having the best combination of both attributes?",
+    "answer": "Insufficient information.",
+    "evidence_doc_ids": [],
+    "question_type": "null_query"
+  },
+  {
+    "question": "Considering the economic analysis from Bloomberg and the agricultural developments reported by Reuters, which minister, responsible for the finance portfolio in Zimbabwe, also announced a partnership with an international firm to boost crop production in the country?",
+    "answer": "Insufficient information.",
+    "evidence_doc_ids": [],
+    "question_type": "null_query"
+  }
+]
